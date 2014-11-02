@@ -28,3 +28,6 @@ The parameters for generating the accessory are:
 4. The port you want the server to listen on for this accessory. Note that you need two ports, the port you specify here and the one above it. In this example, it would use ports 11822 and 11823, so the next available port would be 11824.  
 5. The PIN you will use to pair the device to your phone with.  
 6. The accessory controller you created above.  
+
+For more information, see the issue on this topic:  
+https://github.com/KhaosT/HAP-NodeJS/issues/1
