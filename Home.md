@@ -7,6 +7,3 @@ Pages
 [Tips](https://github.com/KhaosT/HAP-NodeJS/wiki/TIps)  
 [Accessory Support](https://github.com/KhaosT/HAP-NodeJS/wiki/Accessory-Support)  
 
-
-
-Video of HAP-NodeJS with console output: http://youtu.be/CBRmm5d9Vx0
