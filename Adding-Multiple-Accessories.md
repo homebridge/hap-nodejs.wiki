@@ -21,7 +21,7 @@ The parameters for `generateInfoService()` are:
 
 You can put whatever you want to see in the app for those values.
 
-The parameters for generating the accessory are:
+The parameters for generating the accessory are:  
 1. Accessory name  
 2. Identifier (in the format of a MAC address, should be unique)  
 3. The storage variable created at the beginning of Core.js  
