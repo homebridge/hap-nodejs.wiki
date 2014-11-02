@@ -1,6 +1,10 @@
-Requested Accessories
-=====================
+User Requested Accessories
+==========================
 
-Implemented Accessories
-=======================
+* Nest Thermostat   
+* Phillips Hue Lights  
+* Universal Devices ISY Insteon/Zigbee/Zwave Lighting Controller  
+ 
 
+Known Implemented Accessories
+=============================
