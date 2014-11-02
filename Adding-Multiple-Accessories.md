@@ -22,9 +22,9 @@ The parameters for `generateInfoService()` are:
 You can put whatever you want to see in the app for those values.
 
 The parameters for generating the accessory are:
-1. Accessory name
-2. Identifier (in the format of a MAC address, should be unique)
-3. The storage variable created at the beginning of Core.js
-4. The port you want the server to listen on for this accessory. Note that you need two ports, the port you specify here and the one above it. In this example, it would use ports 11822 and 11823, so the next available port would be 11824.
-5. The PIN you will use to pair the device to your phone with
-6. The accessory controller you created above.
+1. Accessory name  
+2. Identifier (in the format of a MAC address, should be unique)  
+3. The storage variable created at the beginning of Core.js  
+4. The port you want the server to listen on for this accessory. Note that you need two ports, the port you specify here and the one above it. In this example, it would use ports 11822 and 11823, so the next available port would be 11824.  
+5. The PIN you will use to pair the device to your phone with.  
+6. The accessory controller you created above.  
