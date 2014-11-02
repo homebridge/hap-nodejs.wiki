@@ -12,4 +12,4 @@ In order to do anything with HomeKit, you need an iOS device running iOS 8 or la
 
 1. Allow the app access to your home data if it asks for it.
 
-From within this app, you can pair your various HomeKit devices to your iOS device, as well as remove already paired devices. You can also control the devices you have paired. 
+From within this app, you can pair your various HomeKit devices to your iOS device, as well as remove already paired devices. You can also control the devices you have paired. The default PIN for pairing a HomeKit device provided by HAP-NodeJS is 031-45-154 (the hyphens don't matter when entering on the device).
