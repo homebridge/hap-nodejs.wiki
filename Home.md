@@ -1,5 +1,5 @@
-How-To's
-========
+Pages
+=====
 [Installing](https://github.com/KhaosT/HAP-NodeJS/wiki/Installing)  
 [Setting up iOS Connection](https://github.com/KhaosT/HAP-NodeJS/wiki/Setting-up-iOS-Connection)  
 [Adding Multiple Accessories](https://github.com/KhaosT/HAP-NodeJS/wiki/Adding-Multiple-Accessories)  
