@@ -1,4 +1,4 @@
-Welcome to the HAP-NodeJS wiki!
+Welcome to the HAP-NodeJS wiki!  
 Video of HAP-NodeJS with console output: http://youtu.be/CBRmm5d9Vx0
 
 ### Quick Tip: Modifying the switch characteristic
