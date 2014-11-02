@@ -4,7 +4,7 @@ Pages
 [Setting up iOS Connection](https://github.com/KhaosT/HAP-NodeJS/wiki/Setting-up-iOS-Connection)  
 [Adding Multiple Accessories](https://github.com/KhaosT/HAP-NodeJS/wiki/Adding-Multiple-Accessories)  
 [FAQ's](https://github.com/KhaosT/HAP-NodeJS/wiki/FAQ's)  
-[Tips](https://github.com/KhaosT/HAP-NodeJS/wiki/TIps)
+[Tips](https://github.com/KhaosT/HAP-NodeJS/wiki/TIps)  
 [Accessory Support](https://github.com/KhaosT/HAP-NodeJS/wiki/Accessory-Support)  
 
 
