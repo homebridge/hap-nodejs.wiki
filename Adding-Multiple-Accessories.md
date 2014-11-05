@@ -1,3 +1,5 @@
+Note: This is outdated and will not work anymore. A new guide will be available soon.  
+
 To add more than the default Test Accessories to HAP-NodeJS is quite simple. In Core.js before the `generateLightService()` function, you can add the following:  
 
 
