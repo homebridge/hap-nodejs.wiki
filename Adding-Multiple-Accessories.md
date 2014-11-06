@@ -1,35 +1,7 @@
-Note: This is outdated and will not work anymore. A new guide will be available soon.  
+Adding accessories to your installation of HAP-NodeJS is simple. This guide gives an overview of the steps you need to do to add your own accessories.
 
-To add more than the default Test Accessories to HAP-NodeJS is quite simple. In Core.js before the `generateLightService()` function, you can add the following:  
-
-
-    //First create and set up an accessory controller for this accessory.
-    var accessoryController_accessoryName = new AccessoryController_Factor.AccessoryController();
-    var infoService_accessoryName = generateInfoService("Test", "Rev 1", "A1S2NASF88EW", "Oltica");
-    var lightService_accessoryName = generateLightService()
-    accessoryController_accessoryName.addService(infoService_accessoryName);
-    accessoryController_accessoryName.addService(lightService_accessoryName);
-
-    //Now that we have created the accessory controller, create and set up the accessory
-    var accessoryName = new accessory_Factor.Accessory("Test", "1A:2B:3C:4D:5E:FF", storage,parseInt(11822), "031-45-154", accessoryController_accessoryName);
-    accessoryName.publishAccessory();
-
-
-The parameters for `generateInfoService()` are:  
-1. Accessory name  
-2. Accessory model  
-3. Serial number (this does not have to be unique)  
-4. Manufacturer
-
-You can put whatever you want to see in the app for those values.
-
-The parameters for generating the accessory are:  
-1. Accessory name  
-2. Identifier (in the format of a MAC address, should be unique)  
-3. The storage variable created at the beginning of Core.js  
-4. The port you want the server to listen on for this accessory. Note that you need two ports, the port you specify here and the one above it. In this example, it would use ports 11822 and 11823, so the next available port would be 11824.  
-5. The PIN you will use to pair the device to your phone with.  
-6. The accessory controller you created above.  
-
-For more information, see the issue on this topic:  
-https://github.com/KhaosT/HAP-NodeJS/issues/1
+1. Stop any currently running instances of the HAP-NodeJS server.
+1. Make sure you are running the latest version of the code. Do this by checking out the repository again or running `git update`.
+1. Duplicate one of the accessory scripts in the accessories folder.
+1. Once you have duplicated it, customizing your accessory is as simple as changing the values provided in the file. Make sure that you make the `username` property unique between all the accessories you add and the ones that came with the installation. It is not recommended to change the `pincode` property without fully understanding the restrictions on HomeKit PINs (they cannot be too easy to guess, etc).
+1. After you have finished editing the file, save and close it. Run the server again (`node Core.js`) and you should be all finished adding your custom accessory. 
