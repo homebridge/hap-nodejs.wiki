@@ -4,6 +4,7 @@ Community requested list
 
 * Nest Thermostat   
 * Phillips Hue Lights  
+    - [Rens Verhoeven's fork](https://github.com/renssies/HAP-NodeJS)
 * Universal Devices ISY Insteon/Zigbee/Zwave Lighting Controller  
  
 Implemented Accessories
