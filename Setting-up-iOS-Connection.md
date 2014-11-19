@@ -1,6 +1,6 @@
 In order to do anything with HomeKit, you need an iOS device running iOS 8 or later and an app that supports HomeKit. To follow the steps here, you will need a membership in Apple's iOS Developer Program as well as a computer running OS X 10.9 or later with Xcode 6 or later installed.
 
-1. Download the HomeKitDemo app from <a href="http://github.com/KhaosT/HomeKitDemo">here</a> on the computer running OS X.
+1. Download the HomeKitDemo app from <a href="https://github.com/KhaosT/HomeKit-Demo">here</a> on the computer running OS X.
 
 1. Open "HomeKitDemo.xcodeproj". 
 
