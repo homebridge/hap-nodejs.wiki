@@ -19,3 +19,5 @@ This is a brief guide to installing HAP-NodeJS on an Ubuntu/Debian system.
     ``node Core.js``  
 
 It will probably give you errors about missing modules. Install these using ``npm install <module name>``, replacing ``<module name>`` with the name of the module it is missing. After installing the module it wanted, run ``npm rebuild`` and try to run the server again with ``node Core.js``. Repeat installing missing modules until the server launches with no errors. HAP-NodeJS is now all set up.
+
+YouTube Tutorial on Raspberry Pi (could be used for other Linux/ARM devices): https://youtu.be/93J-tavDG6o
