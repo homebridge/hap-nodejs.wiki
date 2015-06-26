@@ -14,3 +14,6 @@ Accessories
     - Sonos
     - WeMo
     - Xfinity Home
+* KNX home automation bus system
+    - currently supported: light switches and light dimmers
+    - [Repo](https://github.com/snowdd1/HAP-NodeJS-KNX)
