@@ -18,6 +18,4 @@ Accessories
     - SmartThings
     - X10
     - Philips Hue
-* KNX home automation bus system
-    - currently supported: light switches and light dimmers
-    - [Repo](https://github.com/snowdd1/HAP-NodeJS-KNX)
+    - KNX home automation bus system
