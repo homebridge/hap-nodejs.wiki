@@ -1,7 +1,8 @@
 Accessories
 ===========
 
-* Nest Thermostat   
+* Nest Thermostat
+    - [Raspberry Pi+HomeKit with Nest (text tutorial)](https://github.com/legotheboss/HAP-Accessories/wiki/HAP-NodeJS-and-Nest-Thermostat)   
 * Phillips Hue Lights  
     - [Rens Verhoeven's fork](https://github.com/renssies/HAP-NodeJS) or [HomeBridge](https://github.com/nfarina/homebridge)
 * Universal Devices ISY Insteon/Zigbee/Zwave Lighting Controller    
