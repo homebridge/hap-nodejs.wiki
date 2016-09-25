@@ -12,7 +12,7 @@ A camera object in HAP-NodeJS must implements the following:
 
 > Array of ``Service``
 
-> iOS expects a ``CameraControl`` service and a ``CameraRTPStreamManagement`` service. The accessory can provide multiple ``CameraRTPStreamManagement`` services to iOS. To simplify the stream parameter negotiation, HAP-NodeJS provides a helper class ``StreamController`` which handles the stream request from iOS device.
+> iOS expects a ``CameraControl`` service and a ``CameraRTPStreamManagement`` service. The accessory can provide multiple ``CameraRTPStreamManagement`` services to iOS. To simplify the stream parameter negotiation, HAP-NodeJS provides a helper class ``StreamController`` which handles the stream request from iOS device. For more information about ``StreamController``, please refer to section [StreamController](#streamcontroller).
 
 > The number of ``CameraRTPStreamManagement`` services determines the number of concurrent streams the accessory can support. Apple recommends accessory to support at least two concurrent streams. 
 
@@ -21,6 +21,52 @@ A camera object in HAP-NodeJS must implements the following:
 > This method will be invoked when iOS device requests snapshot from the accessory. The ``request`` contains ``width`` and ``height`` of the requested snapshot. The ``callback`` is a function that expects ``error`` or ``snapshot`` image buffer.
 
 > iOS expects the snapshot to be under JPEG format. Please try to honor the requested ``width`` and ``height`` and not send a **huge** snapshot back to callback. HomeKit on iOS may crash when it receives a huge snapshot.
+
+## StreamController
+
+``StreamController`` is a helper class which manages ``CameraRTPStreamManagement`` service and handles stream negotiation from iOS device. The constructor takes in [``Identifier``](#identifier), [``Options``](#options) and the [``StreamDelegate``](#StreamDelegate) object.
+
+### Identifier
+
+``Identifier`` is used to differentiate ``CameraRTPStreamManagement`` services. It must be unique for each ``StreamController``.
+
+### Options
+
+``Options`` is used to determine the accessory's streaming capabilities.
+
+```js
+{
+  proxy: bool, // Accessory needs RTP/RTCP MUX Proxy
+  srtp: bool, // Accessory supports SRTP AES_CM_128_HMAC_SHA1_80
+  video: {
+    resolutions: [
+      [1920, 1080, 30], // Width, Height, framerate
+      [320, 240, 15], // Apple Watch requires this configuration
+      ...
+    ],
+    codec: {
+      profiles: [0, 1, 2], // Enum, please refer StreamController.VideoCodecParamProfileIDTypes
+      levels: [0, 1, 2] // Enum, please refer StreamController.VideoCodecParamLevelTypes
+    }
+  },
+  audio: {
+    codecs: [
+      {
+        type: "OPUS", // Audio Codec, as of iOS 10.1, HomeKit only supports OPUS and AAC-eld
+        samplerate: 24 // Sample Rate, Apple Watch only supports 16KHz
+      },
+      {
+        type: "AAC-eld",
+        samplerate: 16
+      }
+    ]
+  }
+}
+```
+
+### StreamDelegate
+
+``StreamController`` expects a delegate object that handles the actual streaming request to iOS device. The delegate object needs to implement the following:
 
  - prepareStream(request, callback(response))
 
