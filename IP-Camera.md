@@ -84,8 +84,8 @@ Prepare stream stage allows accessory to setup RTP server. Depends on whether th
 
 ```js
 {
-  sessionID: Buffer, // Contains UUID of the session,
-  targetAddress: String, // IP address for where the stream should be send to
+  sessionID: Buffer, // Contains UUID of the session.
+  targetAddress: String, // IP address for where the stream should be send to.
   video: {
     port: Int, // RTP/RTCP port which the video stream should be send to. This field may not present if accessory requires proxy.
 
@@ -143,3 +143,55 @@ Prepare stream stage allows accessory to setup RTP server. Depends on whether th
 ```
 
 ## Handle Stream Request
+
+After prepare stream finishes, iOS device will send command to actually start streaming, reconfigure the streaming parameters and stop streaming. All those requests will be handled by this function. Depends on the type, the request may have different fields.
+
+#### Request
+
+All requests will have at least the following fields.
+
+```js
+{
+  sessionID: Buffer // Contains UUID of the session.
+  type: String // Type of the request, can be `start`, `stop`, or `reconfigure`.
+  ...
+}
+```
+
+#### Start
+```js
+{
+  video: {
+    profile: Int, // Enum, refer StreamController.VideoCodecParamProfileIDTypes
+    level: Int, // Enum, refer StreamController.VideoCodecParamLevelTypes
+    width: Int, // Width of the stream
+    height: Int, // Height of the stream
+    fps: Int, // Framerate of the stream
+    ssrc: Int, // Synchronization source of incoming stream
+    pt: Int, // Payload Type
+    max_bit_rate: Int, // Max Bit Rate
+    rtcp_interval: Int, // RTCP Interval
+    mtu: Int // MTU
+  },
+  audio: {
+    codec: Int, // Enum, refer StreamController.AudioCodecTypes
+    channel: Int, // Number of Channels
+    bit_rate: Int, // Bit Rate
+    sample_rate: Int, // Sample Rate
+    packet_time: Int, // Packet Time
+    ssrc: Int, // Synchronization source of incoming stream
+    pt: Int, // Payload Type
+    max_bit_rate: Int, // Max Bit Rate
+    rtcp_interval: Int, // RTCP Interval
+    comfort_pt: Int, // Payload Type for comfort noise
+  }
+}
+```
+
+#### Reconfigure
+
+iOS device will request reconfigure stream when network condition changes. It has similar format as [Start](#start) but only has ``video`` section. Not all fields will be present in ``video`` section under reconfigure request.
+
+#### Stop
+
+iOS device will send stop request when it wants to stop streaming. It only has the basic ``request`` payload.
