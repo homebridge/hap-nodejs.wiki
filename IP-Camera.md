@@ -24,7 +24,7 @@ A camera object in HAP-NodeJS must implements the following:
 
 ## StreamController
 
-``StreamController`` is a helper class which manages ``CameraRTPStreamManagement`` service and handles stream negotiation from iOS device. The constructor takes in [``Identifier``](#identifier), [``Options``](#options) and the [``StreamDelegate``](#StreamDelegate) object.
+``StreamController`` is a helper class which manages ``CameraRTPStreamManagement`` service and handles stream negotiation from iOS device. The constructor takes in [``Identifier``](#identifier), [``Options``](#options) and the [``StreamDelegate``](#streamdelegate) object.
 
 ### Identifier
 
