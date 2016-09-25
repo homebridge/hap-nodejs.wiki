@@ -195,3 +195,9 @@ iOS device will request reconfigure stream when network condition changes. It ha
 #### Stop
 
 iOS device will send stop request when it wants to stop streaming. It only has the basic ``request`` payload.
+
+## HomeKit integrations
+
+Currently HomeKit offers two integrations for IP Camera. If you place the camera accessory and a doorbell in the same room, when the doorbell event occurs, iOS will show a rich notification. The rich notification allows to you control other accessories under the same room. (Like a door lock)
+
+Secondly, if you place the camera accessory and a motion sensor in the same room, when the motion sensor sends out motion detected event, iOS will show a notification containing the snapshot from the IP Camera.
