@@ -20,7 +20,7 @@ A camera object in HAP-NodeJS must implements the following:
 
 > This method will be invoked when iOS device requests snapshot from the accessory. The ``request`` contains ``width`` and ``height`` of the requested snapshot. The ``callback`` is a function that expects ``error`` or ``snapshot`` image buffer.
 
-> iOS expects the snapshot to be under JPEG format. Please try to honor the requested ``width`` and ``height`` and not send a **huge** snapshot back to callback. HomeKit on iOS may crash when it receives a huge snapshot.
+> iOS expects the snapshot to be under JPEG format. Please try to honor the requested ``width`` and ``height`` and not send a **huge** snapshot back to callback. HomeKit on iOS may crash if snapshot is too big.
 
 ## StreamController
 
