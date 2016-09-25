@@ -78,4 +78,68 @@ A camera object in HAP-NodeJS must implements the following:
 
 ## Prepare Stream
 
+Prepare stream stage allows accessory to setup RTP server. Depends on whether the accessory needs RTP/RTCP proxy, the ``request`` may differs a little bit.
+
+#### Request
+
+```js
+{
+  sessionID: Buffer, // Contains UUID of the session,
+  targetAddress: String, // IP address for where the stream should be send to
+  video: {
+    port: Int, // RTP/RTCP port which the video stream should be send to. This field may not present if accessory requires proxy.
+
+    proxy_rtp: Int, // RTP port which the video stream should be send to. This field will only present if accessory requires proxy.
+    proxy_rtcp: Int, // RTCP port which the video stream should be send to. This field will only present if accessory requires proxy.
+
+    srtp_key: Buffer, // SRTP Key buffer. This field will only present if accessory supports SRTP.
+    srtp_salt: Buffer, // SRTP Salt buffer. This field will only present if accessory supports SRTP.
+  },
+  audio: {
+    port: Int, // RTP/RTCP port which the audio stream should be send to. This field may not present if accessory requires proxy.
+
+    proxy_rtp: Int, // RTP port which the audio stream should be send to. This field will only present if accessory requires proxy.
+    proxy_rtcp: Int, // RTCP port which the audio stream should be send to. This field will only present if accessory requires proxy.
+
+    srtp_key: Buffer, // SRTP Key buffer. This field will only present if accessory supports SRTP.
+    srtp_salt: Buffer, // SRTP Salt buffer. This field will only present if accessory supports SRTP.
+  }
+}
+```
+
+#### Response
+
+```js
+{
+  address: { // Optional if accessory requires proxy.
+    address: String, // IP address of where the stream will coming from
+    type: String // Type of IP address, `v4` or `v6`.
+  },
+  video: {
+    port: Int // RTP/RTCP port of streaming server. Optional if accessory requires proxy.
+    ssrc: Int // Synchronization source of the stream. Optional if accessory requires proxy.
+
+    srtp_key: Buffer // SRTP Key. Required if accessory supports SRTP.
+    srtp_salt: Buffer // SRTP Salt. Required if accessory supports SRTP.
+
+    proxy_pt: Int // Payload Type of input stream. Required only if accessory requires proxy.
+    proxy_server_address: String // IP address of RTP server. Required only if accessory requires proxy.
+    proxy_server_rtp: Int // RTP port. Required only if accessory requires proxy.
+    proxy_server_rtcp: Int // RTCP port. Required only if accessory requires proxy.
+  },
+  audio: {
+    port: Int // RTP/RTCP port of streaming server. Optional if accessory requires proxy.
+    ssrc: Int // Synchronization source of the stream. Optional if accessory requires proxy.
+
+    srtp_key: Buffer // SRTP Key. Required if accessory supports SRTP.
+    srtp_salt: Buffer // SRTP Salt. Required if accessory supports SRTP.
+
+    proxy_pt: Int // Payload Type of input stream. Required only if accessory requires proxy.
+    proxy_server_address: String // IP address of RTP server. Required only if accessory requires proxy.
+    proxy_server_rtp: Int // RTP port. Required only if accessory requires proxy.
+    proxy_server_rtcp: Int // RTCP port. Required only if accessory requires proxy.
+  }
+}
+```
+
 ## Handle Stream Request
