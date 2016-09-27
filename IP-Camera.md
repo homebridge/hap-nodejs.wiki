@@ -177,7 +177,7 @@ All requests will have at least the following fields.
     codec: Int, // Enum, refer StreamController.AudioCodecTypes
     channel: Int, // Number of Channels
     bit_rate: Int, // Bit Rate
-    sample_rate: Int, // Sample Rate
+    sample_rate: Int, // Sample Rate, kHz
     packet_time: Int, // Packet Time
     ssrc: Int, // Synchronization source of incoming stream
     pt: Int, // Payload Type
