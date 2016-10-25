@@ -41,7 +41,7 @@ A camera object in HAP-NodeJS must implements the following:
 ```js
 {
   proxy: bool, // Accessory needs RTP/RTCP MUX Proxy
-  srtp: bool, // Accessory supports SRTP AES_CM_128_HMAC_SHA1_80
+  srtp: bool, // Accessory supports SRTP AES_CM_128_HMAC_SHA1_80, iOS 10.1 requires this value to be true.
   video: {
     resolutions: [
       [1920, 1080, 30], // Width, Height, framerate
