@@ -4,6 +4,7 @@ This is a brief guide to installing HAP-NodeJS on an Ubuntu/Debian system.
      ``sudo apt-get update``  
      ``sudo apt-get git-core libnss-mdns libavahi-compat-libdnssd-dev``  
      ``wget https://nodejs.org/dist/latest-v7.x/node-v7.9.0-linux-xxxxxx.tar.gz``  (change xxxxxx with your architecture - check your rpi's docs)
+
      ``tar -xvf node-v7.9.0-linux-xxxxxx.tar.gz``  
      ``cd node-v7.9.0-linux-xxxxxx.tar.gz``  
      ``sudo cp -R * /usr/local/``
