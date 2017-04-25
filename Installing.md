@@ -2,15 +2,14 @@ This is a brief guide to installing HAP-NodeJS on an Ubuntu/Debian system.
 
 1. Install node.js, npm, node-gyp and other things we need:  
      ``sudo apt-get update``  
-     ``sudo apt-get git-core libnss-mdns libavahi-compat-libdnssd-dev``  
-     ``wget https://nodejs.org/dist/latest-v7.x/node-v7.9.0-linux-xxxxxx.tar.gz``  (change xxxxxx with your architecture - check your rpi's docs)
-
+     ``sudo apt-get git-core libnss-mdns libavahi-compat-libdnssd-dev``.  
+     ``wget https://nodejs.org/dist/latest-v7.x/node-v7.9.0-linux-xxxxxx.tar.gz``  (change xxxxxx with your architecture - check your rpi's docs)  
      ``tar -xvf node-v7.9.0-linux-xxxxxx.tar.gz``  
      ``cd node-v7.9.0-linux-xxxxxx.tar.gz``  
-     ``sudo cp -R * /usr/local/``
-     ``sudo cp -R * /usr/local/``
+     ``sudo cp -R * /usr/local/``  
+     ``cd ..``  
      ``sudo npm config set registry http://registry.npmjs.org/``  
-     ``cd ..``
+     ``sudo npm install -g node-gyp``  
 
 1. Clone the HAP-NodeJS project:  
      ``git clone https://github.com/KhaosT/HAP-NodeJS.git``  
