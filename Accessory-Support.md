@@ -20,3 +20,4 @@ Accessories
     - X10
     - Philips Hue
     - KNX home automation bus system
+    - [Domoticz OpenSource HomeAutomation System](https://github.com/PatchworkBoy/homebridge-edomoticz)
