@@ -2,7 +2,7 @@ iOS 10 added support for IP Camera to HomeKit. The IP Camera protocol is mostly 
 
 To use IP Camera with HAP-NodeJS, you will need construct a ``camera`` object and invoke ``Accessory.configureCameraSource(camera)`` to inform HAP-NodeJS the accessory supports IP Camera. You can use [Camera.js](https://github.com/KhaosT/HAP-NodeJS/blob/master/lib/Camera.js) as the reference and modify from there.
 
-**Please notice that due to protocol limitation, it's not possible to expose multiple cameras via a single HAP Endpoint. Trying to add a camera to a bridged accessory may result unexpected behavior.**
+**Please notice that due to protocol limitation, it's not possible to expose multiple cameras via a single HAP Endpoint. Trying to add a camera to a bridged accessory may result unexpected behavior. (since v0.5.1 bridged cameras are fully supported)**
 
 ## High Level Overview of Camera Object
 
