@@ -28,20 +28,26 @@ Clone the HAP-NodeJS project:
 `git clone https://github.com/KhaosT/HAP-NodeJS.git`
 
 `sudo chown -R pi ./HAP-NodeJS`
+
 `sudo chgrp -R pi ./HAP-NodeJS`
+
 `sudo chmod g+s ./HAP-NodeJS`
+
 `sudo chmod u+s ./HAP-NodeJS`
 
 Go into the directory where you cloned it:
 `cd HAP-NodeJS`
 
 Rebuild npm:
+
 `npm rebuild`
 
 Install modules:
+
 `npm install`
 
 `npm install --only=dev`
 
 Try to run the server:
+
 `ts-node --files src/BridgedCore.ts`
