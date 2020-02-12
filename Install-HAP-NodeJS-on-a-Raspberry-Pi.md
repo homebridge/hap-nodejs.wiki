@@ -25,6 +25,7 @@ Install node.js, npm, node-gyp and other things we need:
 `sudo npm install -g typescript`
 
 Clone the HAP-NodeJS project:
+
 `git clone https://github.com/KhaosT/HAP-NodeJS.git`
 
 `sudo chown -R pi ./HAP-NodeJS`
@@ -36,6 +37,7 @@ Clone the HAP-NodeJS project:
 `sudo chmod u+s ./HAP-NodeJS`
 
 Go into the directory where you cloned it:
+
 `cd HAP-NodeJS`
 
 Rebuild npm:
