@@ -53,3 +53,6 @@ Install modules:
 Try to run the server:
 
 `ts-node --files src/BridgedCore.ts`
+
+at this link there are more article about HAP-NodeJS
+[http://www.fargionconsulting.com/tag/hap-nodejs/](http://www.fargionconsulting.com/tag/hap-nodejs/)
