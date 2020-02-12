@@ -1,3 +1,5 @@
+This is a brief guide to installing HAP-NodeJS on Raspberri Pi
+Install node.js, npm, node-gyp and other things we need:
 `sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get dist-upgrade`
 
 `sudo apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y`
