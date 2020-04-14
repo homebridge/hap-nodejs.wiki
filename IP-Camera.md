@@ -1,3 +1,6 @@
+**DEPRECATION** This page contains documentation of in deprecated API. Use with care.
+The CameraSource API was replaced by the `CameraController` API.
+
 iOS 10 added support for IP Camera to HomeKit. The IP Camera protocol is mostly based on [RTP](https://en.wikipedia.org/wiki/Real-time_Transport_Protocol) with [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol). HAP-NodeJS updated to support IP Camera with v0.4.0.
 
 To use IP Camera with HAP-NodeJS, you will need construct a ``camera`` object and invoke ``Accessory.configureCameraSource(camera)`` to inform HAP-NodeJS the accessory supports IP Camera. You can use [Camera.ts](https://github.com/KhaosT/HAP-NodeJS/blob/master/src/lib/Camera.ts) as the reference and modify from there.
