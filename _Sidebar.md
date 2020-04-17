@@ -2,7 +2,6 @@
 
 ### HAP-NodeJS
 * [[Home]]
-* [[Beta]]
 
 ### Troubleshooting
 * [[FAQ]]
