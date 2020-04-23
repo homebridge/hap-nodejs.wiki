@@ -3,7 +3,7 @@ Before reading this guide you should already have read the wiki page about [[Hom
 In this guide we gonna create a NodeJS module using HAP-NodeJS as a library to expose a simple HomeKit Light accessory.  
 It basically resembles the light example provided in the [examples](https://github.com/homebridge/HAP-NodeJS-examples) 
 repository. So fell free to have a look at that as well, especially if you want an example written in Typescript, as this
-guide will only Javascript for the sake of a simpler project setup.
+guide will only show an example written in Javascript for the sake of a simpler project setup.
 
 ## Toolchain setup
 
