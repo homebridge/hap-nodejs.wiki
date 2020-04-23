@@ -16,7 +16,7 @@ The `On` characteristic defines a format of `bool`, meaning it accepts a value o
 on or off. The `On` characteristic is not only used for the `Switch` service, but also for example for the `Outlet` service.
 It's basically used for any service which can be turned on or off.
 
-To illustrate the above terms imagine the following example:  
+**To illustrate the above terms imagine the following example:**  
 You got a motion sensor which incorporates a temperature sensor and a light level sensor. Your implementation would 
 expose one accessory (representing the one physical device) exposing three services: a `MotionSensor` service, a
 `TemperatureSensor` service and a `LightSensor` service, as this are all the functionalities your device supports.
