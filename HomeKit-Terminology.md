@@ -8,9 +8,9 @@ how HomeKit works is the HomeKit Accessory Protocol (HAP) specification found on
 * **Service**: A service is a way of grouping the functionality of a certain device type. Common services are `Switch`, 
 `Lightbulb` or `Outlet`. A service consist of multiple required and optional characteristics.
 There are multiple Apple predefined services which can be found in the HAP specification.
-Apple predefined services are the only services which can be controlled with the Home app or Siri.
+Apple predefined services are the only services which can be controlled with the Home app or using Siri.
 * **Characteristic**: A characteristic is the actual control point to interact with functionality of a service.
-For example, the `switch` service has the required characteristic `On`. Characteristics can be read or written to 
+For example, the `Switch` service has the required characteristic `On`. Characteristics can be read or written to 
 (additionally they can also send updates, so called events). The characteristic defines a certain `format` for their value.
 The `On` characteristic defines a format of `bool`, meaning it accepts a value of `true` or `false`, which represent 
 on or off. The `On` characteristic is not only used for the `Switch` service, but also for example for the `Outlet` service.
