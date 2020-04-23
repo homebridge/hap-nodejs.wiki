@@ -1,8 +1,26 @@
-HAP-NodeJS
-=====
+# HAP-NodeJS
 
-HAP-NodeJS wiki pages are currently in the process of being rewritten and fully updated.
+HAP-NodeJS is an implementation of the HomeKit Accessory Protocol (HAP), as specified by Apple as part of the 
+HomeKit Framework, written in Typescript and to be run using Node.js.
+
+HAP-NodeJS is intended to be used as a library to easily implement your own HomeKit Accessory.
+It does not provide any implementation for any popular devices out there.  
+If you are searching for a pluggable HomeKit bridge with over a thousand community driven plugins to bring HomeKit
+support to devices which do not support HomeKit out of the box, you may want to look at the 
+[homebridge](https://github.com/homebridge/homebridge) project (which also uses HAP-NodeJS internally).
+
+
+If you are still here below are some resources to get you started with developing your first own HomeKit accessory.
+
+* [[Important HomeKit Terminology | HomeKit-Terminology]]
+* [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-Beginners-Guide]]
+* [[FAQ]]
+
+---
+
+_HAP-NodeJS wiki pages are currently in the process of being rewritten and fully updated.
 All pages containing invalid and old information got deleted.
-Thanks for your patience.
+Thanks for your patience._
 
-* [[FAQ]]  
+#### Outdated pages
+* [[IP Cameras | IP-Camera]]
