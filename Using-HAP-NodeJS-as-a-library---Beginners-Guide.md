@@ -1,5 +1,3 @@
-# Using HAP-NodeJS as a library - Beginners Guide
-
 Before reading this guide you should already have read the wiki page about [[HomeKit Terminology | HomeKit-Terminology]].
 
 In this guide we gonna create a NodeJS module using HAP-NodeJS as a library to expose a simple HomeKit Light accessory.  
