@@ -3,7 +3,7 @@
 ### HAP-NodeJS
 * [[Home]]
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
-* [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-Beginners-Guide]]
+* [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library:-Beginners-Guide.md]]
 
 ### Troubleshooting
 * [[FAQ]]

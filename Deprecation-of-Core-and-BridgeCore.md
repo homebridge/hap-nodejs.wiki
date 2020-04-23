@@ -15,12 +15,12 @@ always be stable and include changes not yet released.
 * With the latest migration to Typescript it got less straight forward for users to set up and start their accessories.
 
 As a result we strongly encourage users to write their plugins using `HAP-NodeJS` as a library.
-There is a guide to get you started: [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-Beginners-Guide]].  
+There is a guide to get you started: [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library:-Beginners-Guide.md]].  
 
 ## Migration
 
 First of all, you may have a look at the already mentioned 
-[[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-Beginners-Guide]].
+[[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library:-Beginners-Guide.md]].
 
 But in short:
 * You will need to set up a new node project. You can choose to write your plugin in JavaScript or Typescript.
