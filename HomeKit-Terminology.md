@@ -14,7 +14,7 @@ For example, the `Switch` service has the required characteristic `On`. Characte
 (additionally they can also send updates, so called events). The characteristic defines a certain `format` for their value.
 The `On` characteristic defines a format of `bool`, meaning it accepts a value of `true` or `false`, which represent 
 on or off. The `On` characteristic is not only used for the `Switch` service, but also for example for the `Outlet` service.
-Basically any service which can be turned on or off.
+It's basically used for any service which can be turned on or off.
 
 To illustrate the above terms imagine the following example:  
 You got a motion sensor which incorporates a temperature sensor and a light level sensor. Your implementation would 
