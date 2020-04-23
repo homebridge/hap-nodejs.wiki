@@ -57,7 +57,7 @@ It is written in [JavaScript Object Notation](https://en.wikipedia.org/wiki/JSON
 ```
 
 **An explanation for the relevant fields used above:**
-* `name`: this property set the name of your module. It is used if you want to publish your package to the [npm registry](https://docs.npmjs.com/misc/registry)
+* `name`: this property sets the name of your module. It is used if you want to publish your package to the [npm registry](https://docs.npmjs.com/misc/registry)
 * `version`: this property is used to define the current version and should use [Semantic Versioning](https://semver.org)
 * `description`: just a short descriptive text of your module
 * `main`: this is the main entry point for your module. This is where execution begins. We set it here to the `light.js` 
