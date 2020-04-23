@@ -13,7 +13,7 @@ support to devices which do not support HomeKit out of the box, you may want to 
 If you are still here below are some resources to get you started with developing your first own HomeKit accessory.
 
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
-* [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library.md]]
+* [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library]]
 * [[FAQ]]
 
 ---
