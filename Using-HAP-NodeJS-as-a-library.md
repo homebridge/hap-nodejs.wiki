@@ -271,7 +271,7 @@ node light.js
 
 Now you can navigate into the Home App and add the accessory to your Home with the provided setup code.
 
-Horray you managed to add your first custom HomeKit accessory!
+**Horray you managed to add your first custom HomeKit accessory!**
 
 ## Building upon the example
 
