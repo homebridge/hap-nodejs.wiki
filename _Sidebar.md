@@ -4,7 +4,7 @@
 * [[Home]]
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
 * [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library]]
-* [[Beta]]
+* [[Release Cycle | Release-Cycle]]
 
 ### Troubleshooting
 * [[FAQ]]
