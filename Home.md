@@ -1,7 +1,8 @@
 # HAP-NodeJS
 
-HAP-NodeJS is an implementation of the HomeKit Accessory Protocol (HAP), as specified by Apple as part of the 
-HomeKit Framework, written in Typescript and to be run using Node.js.
+HAP-NodeJS is an implementation of the HomeKit Accessory Server as specified in the HomeKit Accessory Protocol (HAP),
+which is defined by Apple as part of the HomeKit Framework.
+It is written in Typescript and compiled to Javascript to be run using Node.js.
 
 HAP-NodeJS is intended to be used as a library to easily implement your own HomeKit Accessory.
 It does not provide any implementation for any popular devices out there.  
