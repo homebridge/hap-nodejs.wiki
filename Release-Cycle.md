@@ -59,6 +59,9 @@ HAP-NodeJS's git workflow consist of two branches:
     Once development for the planned release is finished and once the beta branch became stable it gets merge into 
     the `master` branch and will be release under the planned version.
 
+If a feature requires to be worked on over a longer time period, consider creating a designated
+feature branch to increase the stability of the `beta` branch. 
+
 #### Creating Pull Requests
 
 Any pull request containing `major` or `minor` changes MUST only use the `beta` branch as base branch.
