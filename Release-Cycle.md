@@ -9,7 +9,7 @@ You may also want to have a look at the [CONTRIBUTING][contributing] page.
 We use GitHub projects to track planned features and changes.
 
 Every `major` or `minor` version bump will get its own project named according to 
-the planned version number (`vmajor.minor.patch` while `patch` will always have a value of `0`).  
+the planned version number (`'vmajor.minor.patch'` while `patch` will always have a value of `0`).  
 The projects page must contain only one open project, which describes an upcoming release. 
 The open project represents what currently is worked on at the `beta` branch.
 
