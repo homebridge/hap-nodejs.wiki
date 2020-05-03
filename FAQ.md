@@ -4,7 +4,7 @@ Frequently Asked Questions
 ## Debug Mode
 
 `HAP-NodeJS` uses the [debug](https://www.npmjs.com/package/debug) library for logging output. You can enable
-all debug outputs of `HAP-NodeJS` by setting the debug environment variable like the following: `DEBUG=*`.  
+all debug outputs of `HAP-NodeJS` by setting the debug environment variable like the following: `DEBUG=HAP-NodeJS:*`.  
 You may want to look at the [documentation](https://www.npmjs.com/package/debug#wildcards) of debug library for greater
 control over debug output.  
 
