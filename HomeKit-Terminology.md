@@ -24,7 +24,7 @@ You can look up the characteristics define for the given service in the HAP spec
 **required** characteristics you **must** implement (and are automatically added by HAP-NodeJS) and may define a set of
 **optional** characteristics you **may** implement if you want to support the given functionality.
 
-In general all HomeKit devices would only expose a single accessory. An exception to this is a `Bridge` accessory.
+* **Bridge**: In general all HomeKit devices would only expose a single accessory. An exception to this is a `Bridge` accessory.
 A `Bridge` is a special type of accessory which is able to add multiple accessories. Like for example a Phillips Hue
 bridge would bridge multiple Lights and connect them to your local network. 
 
