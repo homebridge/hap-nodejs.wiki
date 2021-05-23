@@ -191,8 +191,8 @@ let currentLightState = false; // on or off
 The first line creates a new service, to be specific a `Lightbulb` service. The first argument is the name of the service 
 (this is actually the name displayed in the tile in the Home app). All services supported by `HAP-NodeJS` can be accessed
 in that way `Service.*`.  
-A list of all services (and characteristics) can be found in the 
-[HomeKit.ts](https://github.com/homebridge/HAP-NodeJS/blob/master/src/lib/gen/HomeKit.ts) file. Just open it and
+A list of all services and characteristics can be found in 
+[ServiceDefinitions.ts](https://github.com/homebridge/HAP-NodeJS/blob/master/src/lib/definitions/ServiceDefinitions.ts) and [CharacteristicDefinitions.ts](https://github.com/homebridge/HAP-NodeJS/blob/master/src/lib/definitions/CharacteristicDefinitions.ts) respectively. Just open them and
 search for `Lighbulb` and you will find the service definition of the `Lighbulb` service with all its required and
 optional characteristics, like the `On` characteristic (or the optional `Brightness` characteristic present in the code above).
 
