@@ -1,5 +1,5 @@
 As of releases before `0.7.0` users were advised to download the `HAP-NodeJS` repository and startup HAP-NodeJS
-using `Core.ts` and `BridgeCore.ts` to load accessories located in the `accessoires` folder.  
+using `Core.ts` and `BridgeCore.ts` to load accessories located in the `accessories` folder.  
 This way of using `HAP-NodeJS` is deprecated with the release of `0.7.0` and is scheduled to be removed in 
 October 2020.
 
