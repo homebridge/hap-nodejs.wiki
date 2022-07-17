@@ -19,8 +19,8 @@ It's basically used for any service which can be turned on or off.
 **To illustrate the above terms imagine the following example:**  
 You got a motion sensor which incorporates a temperature sensor and a light level sensor. Your implementation would 
 expose one accessory (representing the one physical device) exposing three services: a `MotionSensor` service, a
-`TemperatureSensor` service and a `LightSensor` service, as this are all the functionalities your device supports.
-You can look up the characteristics define for the given service in the HAP specification. All services define a set of
+`TemperatureSensor` service and a `LightSensor` service, as these are all the functionalities your device supports.
+You can look up the characteristics defined for the given service in the HAP specification. All services define a set of
 **required** characteristics you **must** implement (and are automatically added by HAP-NodeJS) and may define a set of
 **optional** characteristics you **may** implement if you want to support the given functionality.
 
