@@ -1,19 +1,19 @@
-Before reading this guide you should already have read the wiki page about [[HomeKit Terminology | HomeKit-Terminology]].
+Before reading this guide, you should already have read the wiki page about [[HomeKit Terminology | HomeKit-Terminology]].
 
-In this guide we gonna create a NodeJS module using HAP-NodeJS as a library to expose a simple HomeKit Light accessory.  
+In this guide, we are going to create a NodeJS module using HAP-NodeJS as a library to expose a simple HomeKit Light accessory.  
 It basically resembles the light example provided in the [examples](https://github.com/homebridge/HAP-NodeJS-examples) 
 repository. So feel free to have a look at that as well, especially if you want an example written in Typescript, as this
-guide will only show an example written in Javascript for the sake of a simpler project setup.
+guide will only show an example written in JavaScript for the sake of a simpler project setup.
 
 ## Toolchain setup
 
-First of all we need to set up our toolchain. For this we will install Node.js and the Node Package Manager (npm)
+First, we need to set up our toolchain. For this, we will install Node.js and the Node Package Manager (npm)
 to manage all dependencies for our project. This guide does currently not provide any installation instructions
 for Node.js for every platform. A good starting point is to just navigate to the [Node.js website](https://nodejs.org/).
-You may want to grab the Long Term Support (LTS) version.  
+You may want to grab the Long-Term Support (LTS) version.  
 You may want to ensure that you install the minimum required node version required by `HAP-NodeJS`.
 
-After that `node` and `npm` should be installed on your computer. You can verify that by running the following commands.
+After that, `node` and `npm` should be installed on your computer. You can verify that by running the following commands.
 A similar output should be printed.
 ```
 $ node -v
@@ -22,7 +22,7 @@ $ npm -v
 6.14.4
 ``` 
 
-To write our code you can use an IDE like Visual Studio Code, WebStorm or just a simple text editor like Atom or Notepad++.
+To write our code, you can use an IDE like Visual Studio Code, WebStorm or just a simple text editor like Atom or Notepad++.
 
 ## Project setup
 
