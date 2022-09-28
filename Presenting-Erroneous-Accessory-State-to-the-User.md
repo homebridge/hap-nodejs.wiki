@@ -1,6 +1,6 @@
 **This page is still in DRAFT state**
 
-TLDR: Your accessory should always be reachable and fully operational.
+**TL;DR: Your accessory should always be reachable and fully operational.**
 
 HomeKit is designed around the philosophy that, if an accessory is reachable over the network (i.e. has published a HomeKit service), the accessory should work. This is analogous to the expectation that users would have with 'non-smart' devices, e.g. a light switch will always work, a door will always open when you push the handle, and a lock will always open with a key. This 'zero downtime' expectation is extremely important for smart home accessories to be viable alternatives to their 'dumb' equivalents, because the failure mode is so disastrous: for example, being able to unlock your front door less than 100% of the time means that, sooner or later, you will be stuck outside your house. One of the ways that Apple 'nudges' developers to create 'zero downtime' devices is by deliberately not offering any practical way for accessories to signal to HomeKit that they are temporarily not operational. (Prior to iOS 11, HomeKit did provide for an 'unreachable' flag, but this has now been removed.)
 
@@ -22,4 +22,4 @@ Almost all services support `StatusActive` as an optional characteristic. If `St
 
 ## Fatal Errors
 
-In severe error cases that require user attention use [`HapStatusError`](https://developers.homebridge.io/HAP-NodeJS/classes/HapStatusError.html) with values of [`HAPStatus`](https://developers.homebridge.io/HAP-NodeJS/enums/HAPStatus.html) (e.g. service communication failure, most of the others have special meaning). Again please note that this will force all accessories on the bridge into a 'No Response' state for an extended period of time (often until the Apple Home app is closed and re-opened), and so is almost certainly the wrong course of action.
+In severe error cases that require user attention use [`HapStatusError`](https://developers.homebridge.io/HAP-NodeJS/classes/HapStatusError.html) with values of [`HAPStatus`](https://developers.homebridge.io/HAP-NodeJS/enums/HAPStatus.html) (e.g. service communication failure, most of the others have special meaning). Again please note that this will force the accessory (and, under some circumstances, all accessories on the bridge) into a 'No Response' state for an extended period of time (often until the Apple Home app is closed and re-opened), and so is almost certainly the wrong course of action.
