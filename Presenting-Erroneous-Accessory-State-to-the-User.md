@@ -14,12 +14,12 @@ Below, we describe some mechanisms to signal a 'not ready' state to a user if th
 
 ## Using dedicated, Accessory-specific characteristic values
 
-Some services expose characteristics that can be used to encode a 'not ready' or a 'safe default' state (e.g. AirQuality characteristic has an `unknown` value, or for example a sensor can return a not-detected state).
+Many services expose characteristics that can be used to signal a 'not ready' or 'fault' state (e.g. `AirQuality` characteristic has an `unknown` value, `MotionSensor` service has a `StatusFault` characteristic). If these are not available or suitable, return a 'safe default' state (for example, a sensor can return a not-detected state).
 
 ## Using the `StatusActive` Characteristic
 
 Almost all services support `StatusActive` as an optional characteristic. If `StatusActive` is set to false, this does not affect HomeKit's operation per se, but it will show 'Status Active - No' in the accessory's settings page in the Apple Home app. This will provide a visual cue to the user that the accessory is not operational.
 
-## Fatal Errors
+## Fatal (Permanent) Errors
 
-In severe error cases that require user attention use [`HapStatusError`](https://developers.homebridge.io/HAP-NodeJS/classes/HapStatusError.html) with values of [`HAPStatus`](https://developers.homebridge.io/HAP-NodeJS/enums/HAPStatus.html) (e.g. service communication failure, most of the others have special meaning). Again please note that this will force the accessory (and, under some circumstances, all accessories on the bridge) into a 'No Response' state for an extended period of time (often until the Apple Home app is closed and re-opened), and so is almost certainly the wrong course of action.
+In severe error cases that require user attention use [`HapStatusError`](https://developers.homebridge.io/HAP-NodeJS/classes/HapStatusError.html) with values of [`HAPStatus`](https://developers.homebridge.io/HAP-NodeJS/enums/HAPStatus.html) (e.g. service communication failure, most of the others have special meaning). Again please note that this will force the accessory (and, under some circumstances, all accessories on the bridge) into a 'No Response' state for an extended period of time (often until the Apple Home app is closed and re-opened), and so is almost certainly the wrong course of action, unless there is a permanent error condition that requires user action to rectify (e.g. authentication failure with the remote API service).
