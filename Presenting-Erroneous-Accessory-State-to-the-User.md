@@ -18,7 +18,7 @@ Some services expose characteristics that can be used to encode a 'not ready' or
 
 ## Using the `StatusActive` Characteristic
 
-Almost all services support `StatusActive` as an optional characteristic. If StatusActive is set to false, this does not affect HomeKit's operation per se, but it will show 'Status Active - No' in the accessory's settings page in the Apple Home app. This will provide a visual cue to the user that the accessory is not operational.
+Almost all services support `StatusActive` as an optional characteristic. If `StatusActive` is set to false, this does not affect HomeKit's operation per se, but it will show 'Status Active - No' in the accessory's settings page in the Apple Home app. This will provide a visual cue to the user that the accessory is not operational.
 
 ## Fatal Errors
 
