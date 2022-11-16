@@ -15,6 +15,7 @@ If you are still here below are some resources to get you started with developin
 
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
 * [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library]]
+* [[Presenting Erroneous Accessory State to the User | Presenting-Erroneous-Accessory-State-to-the-User]]
 * [[Release Cycle | Release-Cycle]]
 * [[FAQ]]
 

@@ -2,9 +2,12 @@
 
 ### HAP-NodeJS
 * [[Home]]
+* [[Release Cycle | Release-Cycle]]
+### Guides
+
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
 * [[Beginners guide for using HAP-NodeJS as a library | Using-HAP-NodeJS-as-a-library]]
-* [[Release Cycle | Release-Cycle]]
+* [[Presenting Erroneous Accessory State to the User | Presenting-Erroneous-Accessory-State-to-the-User]]
 
 ### Troubleshooting
 * [[FAQ]]
