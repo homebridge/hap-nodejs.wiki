@@ -9,7 +9,7 @@ guide will only show an example written in JavaScript for the sake of a simpler 
 
 First, we need to set up our toolchain. For this, we will install Node.js and the Node Package Manager (npm)
 to manage all dependencies for our project. This guide does currently not provide any installation instructions
-for Node.js for every platform. A good starting point is to just navigate to the [Node.js website](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip).
+for Node.js for every platform. A good starting point is to just navigate to the [Node.js website](https://nodejs.org/).
 You may want to grab the Long-Term Support (LTS) version.  
 You may want to ensure that you install the minimum required node version required by `HAP-NodeJS`.
 
