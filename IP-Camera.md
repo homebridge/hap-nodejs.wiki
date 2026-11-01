@@ -1,9 +1,14 @@
-**DEPRECATION** This page contains documentation of in deprecated API. Use with care.
-The CameraSource API was replaced by the [`CameraController`](https://developers.homebridge.io/HAP-NodeJS/classes/CameraController.html) API.
+**OUTDATED** This page documents an old API that no longer exists. Don't use it for new code.
+The CameraSource API (`configureCameraSource` and `StreamController`) was replaced by the
+[`CameraController`](https://developers.homebridge.io/hap-nodejs/classes/CameraController.html) API,
+and it was removed in HAP-NodeJS `v1.0.0`.
+For a working example, see [Camera_accessory.ts](https://github.com/homebridge/hap-nodejs/blob/latest/src/accessories/Camera_accessory.ts)
+or the [Homebridge camera plugin template](https://github.com/homebridge/homebridge-plugin-camera-template).
+The rest of this page is kept for reference only.
 
 iOS 10 added support for IP Camera to HomeKit. The IP Camera protocol is mostly based on [RTP](https://en.wikipedia.org/wiki/Real-time_Transport_Protocol) with [SRTP](https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol). HAP-NodeJS updated to support IP Camera with v0.4.0.
 
-To use IP Camera with HAP-NodeJS, you will need construct a ``camera`` object and invoke ``Accessory.configureCameraSource(camera)`` to inform HAP-NodeJS the accessory supports IP Camera. You can use [Camera.ts](https://github.com/KhaosT/HAP-NodeJS/blob/master/src/lib/Camera.ts) as the reference and modify from there.
+To use IP Camera with HAP-NodeJS, you will need construct a ``camera`` object and invoke ``Accessory.configureCameraSource(camera)`` to inform HAP-NodeJS the accessory supports IP Camera. `Camera.ts` (removed) was the reference implementation.
 
 **Please notice that due to protocol limitation, it's not possible to expose multiple cameras via a single HAP Endpoint. Trying to add a camera to a bridged accessory may result unexpected behavior. (since v0.5.1 bridged cameras are fully supported)**
 
