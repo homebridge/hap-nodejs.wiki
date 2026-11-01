@@ -3,6 +3,8 @@
 ### HAP-NodeJS
 * [[Home]]
 * [[Release Cycle | Release-Cycle]]
+* [API Documentation](https://developers.homebridge.io/hap-nodejs/)
+* [Changelog](https://github.com/homebridge/hap-nodejs/blob/latest/CHANGELOG.md)
 ### Guides
 
 * [[Important HomeKit Terminology | HomeKit-Terminology]]
