@@ -10,6 +10,9 @@ If you are searching for a pluggable HomeKit bridge with over a thousand communi
 support to devices which do not support HomeKit out of the box, you may want to look at the 
 [homebridge](https://github.com/homebridge/homebridge) project (which also uses HAP-NodeJS internally).
 
+HAP-NodeJS is published on npm as [`@homebridge/hap-nodejs`](https://www.npmjs.com/package/@homebridge/hap-nodejs).
+HAP-NodeJS `v2.3.0` needs Node.js `v22.12.0` (or a newer `v22` release), `v24` or `v26`.
+The full API is documented at [developers.homebridge.io](https://developers.homebridge.io/hap-nodejs/).
 
 If you are still here below are some resources to get you started with developing your first own HomeKit accessory.
 
@@ -18,12 +21,9 @@ If you are still here below are some resources to get you started with developin
 * [[Presenting Erroneous Accessory State to the User | Presenting-Erroneous-Accessory-State-to-the-User]]
 * [[Release Cycle | Release-Cycle]]
 * [[FAQ]]
+* [[Deprecation of Core.ts and BridgeCore.ts | Deprecation-of-Core-and-BridgeCore]]
 
 ---
-
-_HAP-NodeJS wiki pages are currently in the process of being rewritten and fully updated.
-All pages containing invalid and old information got deleted.
-Thanks for your patience._
 
 #### Outdated pages
 * [[IP Cameras | IP-Camera]]
