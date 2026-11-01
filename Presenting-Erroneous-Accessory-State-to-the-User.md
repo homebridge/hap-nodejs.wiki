@@ -51,9 +51,17 @@ This will provide a visual cue to the user that the accessory is not operational
 ## Fatal (Permanent) Errors
 
 In severe error cases that require user attention use
-[`HapStatusError`](https://developers.homebridge.io/HAP-NodeJS/classes/HapStatusError.html) with values of
-[`HAPStatus`](https://developers.homebridge.io/HAP-NodeJS/enums/HAPStatus.html)
+[`HapStatusError`](https://developers.homebridge.io/hap-nodejs/classes/HapStatusError.html) with values of
+[`HAPStatus`](https://developers.homebridge.io/hap-nodejs/enums/HAPStatus.html)
 (e.g. service communication failure, most of the others have special meaning).
+For example, inside an `onGet` handler:
+
+```js
+characteristic.onGet(() => {
+  throw new HapStatusError(HAPStatus.SERVICE_COMMUNICATION_FAILURE)
+})
+```
+
 Again please note that this will force the accessory
 into a 'No Response' state for an extended period of time (often until the Apple Home app is closed and re-opened; or
 generally put, when the Home App eventually retries to fetch data from the accessory),
