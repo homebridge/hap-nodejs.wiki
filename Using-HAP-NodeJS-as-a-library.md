@@ -18,7 +18,7 @@ to manage all dependencies for our project. This guide does currently not provid
 for Node.js for every platform. A good starting point is to just navigate to the [Node.js website](https://nodejs.org/).
 You may want to grab the Long-Term Support (LTS) version.  
 Make sure you install a Node.js version that `HAP-NodeJS` supports:
-* `v22.12.0` or a newer `v22` release
+* `v22.20.0` or a newer `v22` release
 * any `v24` release
 * any `v26` release
 
@@ -169,7 +169,7 @@ it a totally different name, but using the same name as defined by `HAP-NodeJS` 
 You can also import only the parts you need, for example `import { Accessory, Service } from '@homebridge/hap-nodejs'`.
 
 If your project uses CommonJS (`require`) instead of ES modules, `const hap = require('@homebridge/hap-nodejs')` also works.
-This needs Node.js `v22.12.0` or newer. In that case, use `.then()` instead of `await` around the `publish` call at the end,
+In that case, use `.then()` instead of `await` around the `publish` call at the end,
 because CommonJS files can't use `await` at the top level.
 
 The commented-out line below the imports shows how to store the pairing data in a different folder.

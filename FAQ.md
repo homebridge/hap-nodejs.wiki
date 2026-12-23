@@ -12,8 +12,8 @@ control over debug output.
 
 ## Which Node.js versions are supported?
 
-HAP-NodeJS v2.3.0 supports these Node.js versions:
-* `v22.12.0` or a newer `v22` release (supported by Node.js until April 2027)
+HAP-NodeJS v2.4.0 supports these Node.js versions:
+* `v22.20.0` or a newer `v22` release (supported by Node.js until April 2027)
 * any `v24` release (supported by Node.js until April 2028)
 * any `v26` release (supported by Node.js until April 2029)
 
